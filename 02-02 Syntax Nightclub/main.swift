@@ -29,14 +29,28 @@ var guestGender = ("Männlich", "Weiblich", "Diverse")
 
 let guest1 = ("Max Möchtegern", 24, "Männlich")
 let guest2 = ("Lisa Liebhaber", 19, "Weiblich")
-
+let einlassErlaubnis: Int = 18
+/*
 // Einlasskontrolle
 
-if (guest1.1 >= 18) {
+if (guest1.1 >= einlassErlaubnis) {
 print("Alter ist okay")
 }
 if (clubOpen == false) && (currentNumber < maximumNumber) {
     print("Der Gast \(guest1.0) darf nicht in den Club")
 }
 else { print("Der Gast \(guest1.0) darf in den Club")
+}
+ */
+ // Bonus: Begründung
+
+if !(guest1.1 >= einlassErlaubnis) {
+    print("Tut mir Leid, Sie sind leider zu Jung")
+} else if !clubOpen {
+    print("Der Club ist heute geschlossen")
+} else if !(currentNumber < maximumNumber) {
+    print("Tut mir Leid, der Club ist leider schon voll")
+}
+else {
+    print("Herzlich Willkommen!")
 }
