@@ -4,8 +4,8 @@
 //  Created by Kai Becker on 01.07.24
 
 import Foundation
-
-// 1.2 
+/*
+// 1.2
 //Abfrage 1
 if clubOpen {
     print("Herzlich willkommen im Syntax Nightclub")
@@ -19,4 +19,24 @@ if currentNumber >= maximumNumber {
     print("Der Club ist voll, bitte kommen Sie später wieder")
 } else {
     print("Treten Sie ein!")
+}
+ */
+// Besucherdaten
+
+var guestListe = ("Max Möchtegern", " Lisa Liebhaber")
+var guestAge = ( 24, 19)
+var guestGender = ("Männlich", "Weiblich", "Diverse")
+
+let guest1 = ("Max Möchtegern", 24, "Männlich")
+let guest2 = ("Lisa Liebhaber", 19, "Weiblich")
+
+// Einlasskontrolle
+
+if (guest1.1 >= 18) {
+print("Alter ist okay")
+}
+if (clubOpen == false) && (currentNumber < maximumNumber) {
+    print("Der Gast \(guest1.0) darf nicht in den Club")
+}
+else { print("Der Gast \(guest1.0) darf in den Club")
 }
