@@ -10,5 +10,5 @@ import Foundation
 var clubName: String = " Syntax  Nightclub"
 var clubOpen: Bool = true
 var maximumNumber: Int = 100
-var currentNumber: Int= 50
+var currentNumber: Int = 80
 
