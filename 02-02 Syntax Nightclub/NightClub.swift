@@ -9,7 +9,7 @@ import Foundation
 
 var clubName: String = " Syntax Nightclub"
 var clubOpen: Bool = true
-var maximumNumber: UInt = 100
-var currentNumber: UInt = 11
+var maximumNumber: Int = 100
+var currentNumber: Int = 11
 var greeting: String = "Lieber Gast, herzlich willkommen im Syntax Nightclub!"
 var closing: String = " Der Club hat nun geschlossen"

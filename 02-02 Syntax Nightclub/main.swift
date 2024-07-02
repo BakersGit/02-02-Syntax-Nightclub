@@ -93,21 +93,21 @@ while true {
     
     if currentNumber % 2 == 0 {
         
-        let zufallszahl2 = UInt.random(in: 1...3)
+        let zufallszahl2 = Int.random(in: 1...3)
         
         currentNumber -= zufallszahl2
             
-        print("\(zufallszahl2) Gäste gegangen. Gästeanzahl aktuell: \(currentNumber)")
+        print("\(zufallszahl2) Gäste gegangen.")
         }
     
         else if currentNumber < maximumNumber {
             
         currentNumber += 1
             
-        print("Neuer Gast tritt ein. Gästeanzahl aktuell: \(currentNumber)")
+        print("Neuer Gast tritt ein.")
         }
     
-        if currentNumber == 0 {
+        if currentNumber <= 0 {
             
         print("Alle Gäste haben den Club verlassen.")
             
