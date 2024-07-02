@@ -58,14 +58,15 @@ else {
 */
 
 //Aufgabe 2.1 -------------------------------------------------
-/*
-var greeting: String = "Lieber Gast, herzlich willkommen im Syntax Nightclub!"
 
-while (currentNumber >= 1)  {
-    currentNumber -= 1
+
+var gästeInputOutput = 0
+ 
+while gästeInputOutput < currentNumber  {
+    gästeInputOutput += 1
     print(greeting)
 }
-*/
+
 // Aufgabe 2.2 ------------------------------------------------
 
 while currentNumber > 0 {
@@ -81,4 +82,4 @@ while currentNumber > 0 {
         currentNumber -= 2
     }
 }
-print("Der Club hat nun geschlossen")
+print(closing)

@@ -11,3 +11,5 @@ var clubName: String = " Syntax Nightclub"
 var clubOpen: Bool = true
 var maximumNumber: Int = 100
 var currentNumber: Int = 10
+var greeting: String = "Lieber Gast, herzlich willkommen im Syntax Nightclub!"
+var closing: String = " Der Club hat nun geschlossen"
