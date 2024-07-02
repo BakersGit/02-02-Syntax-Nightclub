@@ -6,14 +6,14 @@
 import Foundation
 /*
 // 1.2
-//Abfrage 1
+//Abfrage 1 --------------------------------------------------
 if clubOpen {
     print("Herzlich willkommen im Syntax Nightclub")
 } else {
     print("Heute ist der Club geschlossen")
 }
 
-//Abfrage 2
+//Abfrage 2 --------------------------------------------------
 
 if currentNumber >= maximumNumber {
     print("Der Club ist voll, bitte kommen Sie später wieder")
@@ -21,7 +21,7 @@ if currentNumber >= maximumNumber {
     print("Treten Sie ein!")
 }
  */
-// Besucherdaten
+// Besucherdaten ---------------------------------------------
 
 var guestListe = ("Max Möchtegern", " Lisa Liebhaber")
 var guestAge = ( 24, 19)
@@ -30,6 +30,7 @@ var guestGender = ("Männlich", "Weiblich", "Diverse")
 let guest1 = ("Max Möchtegern", 24, "Männlich")
 let guest2 = ("Lisa Liebhaber", 19, "Weiblich")
 let einlassErlaubnis: Int = 18
+
 /*
 // Einlasskontrolle
 
@@ -42,8 +43,8 @@ if (clubOpen == false) && (currentNumber < maximumNumber) {
 else { print("Der Gast \(guest1.0) darf in den Club")
 }
  */
- // Bonus: Begründung
-
+ // Bonus: Begründung -----------------------------------------
+/*
 if !(guest1.1 >= einlassErlaubnis) {
     print("Tut mir Leid, Sie sind leider zu Jung")
 } else if !clubOpen {
@@ -54,3 +55,17 @@ if !(guest1.1 >= einlassErlaubnis) {
 else {
     print("Herzlich Willkommen!")
 }
+*/
+
+//Aufgabe 2.1 -------------------------------------------------
+/*
+var greeting: String = "Lieber Gast, herzlich willkommen im Syntax Nightclub!"
+
+while (currentNumber >= 1)  {
+    currentNumber -= 1
+    print(greeting)
+}
+*/
+// Aufgabe 2.2 ------------------------------------------------
+
+
