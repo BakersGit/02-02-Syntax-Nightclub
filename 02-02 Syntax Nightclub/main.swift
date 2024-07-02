@@ -68,4 +68,17 @@ while (currentNumber >= 1)  {
 */
 // Aufgabe 2.2 ------------------------------------------------
 
-
+while currentNumber > 0 {
+    
+    print("Es sind \(currentNumber) Gäste da")
+    
+    let zufallsZahl = Int.random(in: 1...3 )
+    
+    if zufallsZahl == 1 {
+        currentNumber += 1
+    }
+    if zufallsZahl > 1 {
+        currentNumber -= 2
+    }
+}
+print("Der Club hat nun geschlossen")
