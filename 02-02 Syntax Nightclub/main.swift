@@ -22,7 +22,7 @@ if currentNumber >= maximumNumber {
 }
  */
 // Besucherdaten ---------------------------------------------
-
+/*
 var guestListe = ("Max Möchtegern", " Lisa Liebhaber")
 var guestAge = ( 24, 19)
 var guestGender = ("Männlich", "Weiblich", "Diverse")
@@ -30,7 +30,7 @@ var guestGender = ("Männlich", "Weiblich", "Diverse")
 let guest1 = ("Max Möchtegern", 24, "Männlich")
 let guest2 = ("Lisa Liebhaber", 19, "Weiblich")
 let einlassErlaubnis: Int = 18
-
+*/
 /*
 // Einlasskontrolle
 
@@ -58,7 +58,7 @@ else {
 */
 
 //Aufgabe 2.1 -------------------------------------------------
-
+/*
 
 var gästeInputOutput = 0
  
@@ -66,7 +66,7 @@ while gästeInputOutput < currentNumber  {
     gästeInputOutput += 1
     print(greeting)
 }
-
+*/
 // Aufgabe 2.2 ------------------------------------------------
 
 /*
@@ -89,6 +89,8 @@ print(closing)
 
 // Aufgabe 2.3 --------------------------------------------------------
 
+/*
+
 while true {
     
     if currentNumber % 2 == 0 {
@@ -100,7 +102,7 @@ while true {
         print("\(zufallszahl2) Gäste gegangen.")
         }
     
-    if currentNumber % 2 != 0 && currentNumber < maximumNumber {
+    else if currentNumber % 2 != 0 && currentNumber < maximumNumber {
             
         currentNumber += 1
             
@@ -108,9 +110,42 @@ while true {
         }
     
     if currentNumber <= 0 {
+        if currentNumber < 0{
+            currentNumber = 0
             
-        print("Alle Gäste haben den Club verlassen.")
+            print("Alle Gäste haben den Club verlassen.")
             
-    break
+            break
         }
+    }
 }
+
+*/
+
+// Aufgabe 3.1 Cocktail ------------------------------------------------
+
+let wantsAlcohol = true
+let wantsFruits = true
+let wantsIce = true
+
+while true {
+    
+    print("Tagchen, ein sehr seltsamer Cuba Libre? Kommt sofort!")
+    
+    if wantsIce {
+        print("Es wird Eis ins Glas gegeben")
+    }
+    if wantsAlcohol {
+        print("Es wird 4cl Rum in Glas gegeben")
+    }
+    else { print("Es wird 4cl Lime ins Glas gegeben")
+    }
+    if wantsFruits {
+        print("Es wird  eine Limettenscheibe ins Glas gegebn")
+    }
+    print("Es wird brauner Zucker  ins Glas gegeben")
+    print("Es wird mit Mineralwasser aufgefüllt")
+    
+    break
+}
+
