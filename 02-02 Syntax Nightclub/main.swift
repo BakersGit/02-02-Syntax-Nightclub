@@ -149,3 +149,25 @@ while true {
     break
 }
 
+// Aufgabe 3.2 DJ ------------------------------------------------
+
+var guestsDancing = 15
+
+while guestsDancing > 5 {
+    
+    print("Der Nächste Song wird gespielt")
+    
+    let zufallszahl3 = Int.random(in: 1...3)
+    
+    if zufallszahl3 % 2 == 0 {
+        print("Ein Gast kommt auf die Tanzfläche")
+        guestsDancing += 1
+    }
+    else { guestsDancing -= 2
+        print("Zwei Gäste verlassen die Tanzfläche")}
+    print("Aktuell sind \(guestsDancing) auf der Tanzfläche")
+    sleep(1)
+}
+
+print("Der Rausschmeißer wird gepspielt")
+print("Die Party ist zu Ende")
