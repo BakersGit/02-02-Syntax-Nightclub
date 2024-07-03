@@ -125,7 +125,7 @@ while true {
 // Aufgabe 3.1 Cocktail ------------------------------------------------
 
 let wantsAlcohol = true
-let wantsFruits = true
+let wantsFruits = false
 let wantsIce = true
 
 while true {
