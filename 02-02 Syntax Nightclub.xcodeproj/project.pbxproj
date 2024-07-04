@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		5D4581AA2C32B376001B5BE1 /* NightClub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4581A92C32B376001B5BE1 /* NightClub.swift */; };
+		5D4F523E2C36B9E600C7A7A8 /* Features.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F523D2C36B9E600C7A7A8 /* Features.swift */; };
 		CE8FA08B2C3284110069DEAF /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE8FA08A2C3284110069DEAF /* main.swift */; };
 /* End PBXBuildFile section */
 
@@ -25,6 +26,7 @@
 
 /* Begin PBXFileReference section */
 		5D4581A92C32B376001B5BE1 /* NightClub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightClub.swift; sourceTree = "<group>"; };
+		5D4F523D2C36B9E600C7A7A8 /* Features.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features.swift; sourceTree = "<group>"; };
 		CE8FA0872C3284110069DEAF /* 02-02 Syntax Nightclub */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-02 Syntax Nightclub"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE8FA08A2C3284110069DEAF /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -61,6 +63,7 @@
 			children = (
 				CE8FA08A2C3284110069DEAF /* main.swift */,
 				5D4581A92C32B376001B5BE1 /* NightClub.swift */,
+				5D4F523D2C36B9E600C7A7A8 /* Features.swift */,
 			);
 			path = "02-02 Syntax Nightclub";
 			sourceTree = "<group>";
@@ -123,6 +126,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5D4F523E2C36B9E600C7A7A8 /* Features.swift in Sources */,
 				5D4581AA2C32B376001B5BE1 /* NightClub.swift in Sources */,
 				CE8FA08B2C3284110069DEAF /* main.swift in Sources */,
 			);
