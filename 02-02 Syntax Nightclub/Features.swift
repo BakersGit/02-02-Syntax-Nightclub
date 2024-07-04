@@ -191,3 +191,10 @@ func guestsDancingCounter (){
 
 // Aufgabe 4.1 Code aufräumen ------------------------------------------------
 // erledigt
+
+func priceCounter(price1: Double, price2: Double){
+    print("Bitte warten, ihre Getränkerechnung wird erstellt!")
+    let reciept = price1 + price2
+    print("Ihre Rechnung beträgt insgesamt: \(reciept)€")
+    print("Zahlen Sie Bar oder mit Karte? Tellerwaschen ginge auch")
+}

@@ -4,7 +4,7 @@
 //  Created by Kai Becker on 01.07.24
 
 import Foundation
-
+/*
 openOrClosed()
 clubMembersCount()
 einlassKontrolle()
@@ -14,7 +14,7 @@ closingRandom()
 guestInputOutput()
 cocktailOrder()
 guestsDancingCounter()
-
+*/
 /*------------------------------------------------------------------------------------------------
  Aktuell ergibt sich folgeneder Ablauf der Codes:
  
@@ -30,3 +30,5 @@ guestsDancingCounter()
  10.Gäste kommen und gehen nach Zufall auf die Tanzfläche
  11.DJ spielt "Rausschmeisser" Musik sobald zu wenig auf der Tanzfläche.
  ------------------------------------------------------------------------------------------------*/
+
+priceCounter(price1: 14.5, price2: 14.5)
