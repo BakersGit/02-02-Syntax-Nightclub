@@ -192,6 +192,8 @@ func guestsDancingCounter (){
 // Aufgabe 4.1 Code aufräumen ------------------------------------------------
 // erledigt
 
+// Aufgabe 4.2 Rechner für das Personal --------------------------------------
+
 func priceCounter(price1: Double, price2: Double){
     print("Bitte warten, ihre Getränkerechnung wird erstellt!")
     let reciept = price1 + price2
